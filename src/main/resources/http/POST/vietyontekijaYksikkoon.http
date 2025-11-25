@@ -1,0 +1,10 @@
+POST http://localhost:8080/api/henkilokunta/lisaayksikkoon/1/2
+Content-Type: application/json
+
+{
+
+}
+
+###
+
+###

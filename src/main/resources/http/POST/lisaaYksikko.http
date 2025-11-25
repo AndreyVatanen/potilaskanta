@@ -1,0 +1,13 @@
+POST http://localhost:8080/api/hoitoyksikko/uusiyksikko
+Content-Type: application/json
+
+{
+  "nimi": "terveysasema Siilainen",
+  "hyvinvointialue": "Siun sote",
+  "osoite": "NOLJAKANTIE 17"
+}
+
+###
+
+
+###

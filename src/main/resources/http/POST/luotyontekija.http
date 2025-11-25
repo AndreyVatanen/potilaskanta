@@ -1,0 +1,10 @@
+POST http://localhost:8080/api/henkilokunta/uusityontekija
+Content-Type: application/json
+
+{
+  "nimi": "Pekka",
+  "sukunimi": "Matilainen",
+  "ammattinimike": "Lääkäri"
+
+}
+###

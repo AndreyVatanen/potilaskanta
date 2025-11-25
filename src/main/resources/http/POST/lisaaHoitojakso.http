@@ -1,0 +1,9 @@
+POST http://localhost:8080/api/hoitojakso/lisaa/hoitojakso
+Content-Type: application/json
+
+
+{
+  "aloituspvm": "24.11.2025",
+  "lopetuspvm": "30.11.2025"
+}
+###

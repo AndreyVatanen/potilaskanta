@@ -1,0 +1,10 @@
+POST http://localhost:8080/api/lisaa
+Content-Type: application/json
+
+{
+  "etunimi": "Senja",
+  "sukunimi": "turunen",
+  "puhelinnumero": "2139944444"
+}
+
+###

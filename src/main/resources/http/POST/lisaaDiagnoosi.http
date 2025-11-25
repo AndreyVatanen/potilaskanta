@@ -1,0 +1,10 @@
+POST http://localhost:8080/api/diagnoosit/potilas/6/lisaa
+Content-Type: application/json
+
+{
+  "koodi": "HV-300",
+  "nimi": "vatsakipu",
+  "kuvaus": "epäselvä vatsakipu"
+}
+
+###

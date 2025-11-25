@@ -1,0 +1,13 @@
+POST http://localhost:8080/api/laakelista/potilas/7/lisaa
+Content-Type: application/json
+
+{
+  "laakkeennimi": "Panadol",
+  "vahvuus": "1g",
+  "laakarinOhje": "3x päivässä polvikipuun"
+}
+
+###
+
+
+###
